@@ -23,4 +23,4 @@ Type `quit` to exit.
 Save `messages` to a file when you quit and load it when you start. Then it remembers you tomorrow
 too. That's about five more lines.
 
-Watch the build: [VIDEO 1 LINK]
+Watch the build: https://youtu.be/BATrJOyuqNI

@@ -5,7 +5,7 @@ projects you actually finish. Every project is one file, and every line is expla
 
 | # | Project | Video |
 |---|---|---|
-| 01 | [AI chatbot that remembers you](01-chatbot/) (22 lines, runs on your laptop) | [VIDEO 1 LINK] |
+| 01 | [AI chatbot that remembers you](01-chatbot/) (22 lines, runs on your laptop) | https://youtu.be/BATrJOyuqNI |
 
 ## You need
 
